@@ -1,6 +1,6 @@
 {
   "audit": {
-    "generated_at": "2026-11-29T02:08:03Z",
+    "generated_at": "2026-11-29T10:29:30Z",
     "company": "Acme AI Studio",
     "headline": "Otto found $62,880/year in SaaS waste in Acme AI Studio's stack",
     "tagline": "The agent that audits SaaS spend, finds waste, and bills only when it saves money.",
@@ -176,7 +176,7 @@
     }
   },
   "ledger": {
-    "generated_at": "2026-11-29T02:08:03Z",
+    "generated_at": "2026-11-29T10:29:31Z",
     "business": "Otto Procurement Agent",
     "currency": "usd",
     "payment": {
@@ -191,9 +191,9 @@
       "public_demo_dataset": true
     },
     "stripe_event": {
-      "id": "evt_otto_procurement_1795918083",
+      "id": "evt_otto_procurement_1795948171",
       "type": "checkout.session.completed",
-      "created": 1795918083,
+      "created": 1795948171,
       "livemode": false,
       "data": {
         "object": {
@@ -208,50 +208,50 @@
           }
         }
       },
-      "local_signature": "7b942ba9c1d0ee27df6313f599b20dc3abf9224bea10b9f73e20a9d8acc41c41"
+      "local_signature": "afd2efe127e49e49c40a3b0561be60cdad6778c87061e3e27d4b3049e83da5b1"
     },
     "entries": [
       {
         "type": "revenue",
         "label": "Success-fee checkout: 20% of first-year savings",
         "amount_cents": 1257600,
-        "source": "evt_otto_procurement_1795918083",
-        "timestamp": "2026-11-29T02:08:03Z"
+        "source": "evt_otto_procurement_1795948171",
+        "timestamp": "2026-11-29T10:29:31Z"
       },
       {
         "type": "spend",
         "label": "MoA council SaaS audit",
         "amount_cents": -1850,
         "approved_by": "policy:max_autonomous_ops_spend_5000c",
-        "timestamp": "2026-11-29T02:08:03Z"
+        "timestamp": "2026-11-29T10:29:31Z"
       },
       {
         "type": "spend",
         "label": "Spend ingestion and normalization",
         "amount_cents": -420,
         "approved_by": "policy:max_autonomous_ops_spend_5000c",
-        "timestamp": "2026-11-29T02:08:03Z"
+        "timestamp": "2026-11-29T10:29:31Z"
       },
       {
         "type": "spend",
         "label": "Provisioning plan generation",
         "amount_cents": -960,
         "approved_by": "policy:max_autonomous_ops_spend_5000c",
-        "timestamp": "2026-11-29T02:08:03Z"
+        "timestamp": "2026-11-29T10:29:31Z"
       },
       {
         "type": "spend",
         "label": "Static hosting allocation",
         "amount_cents": -190,
         "approved_by": "policy:max_autonomous_ops_spend_5000c",
-        "timestamp": "2026-11-29T02:08:03Z"
+        "timestamp": "2026-11-29T10:29:31Z"
       },
       {
         "type": "reserve",
         "label": "Reinvested into next SaaS audit cycle",
         "amount_cents": -50000,
         "approved_by": "policy:retain_positive_balance",
-        "timestamp": "2026-11-29T02:08:03Z"
+        "timestamp": "2026-11-29T10:29:31Z"
       }
     ],
     "balance_cents": 1204180,
@@ -259,7 +259,7 @@
     "delivery_status": "audit_and_provisioning_plan_prepared"
   },
   "evidence": {
-    "generated_at": "2026-11-29T02:08:04Z",
+    "generated_at": "2026-11-29T10:29:33Z",
     "replayable": true,
     "company": "Acme AI Studio",
     "evidence_cards": [
@@ -510,8 +510,8 @@
         "mode": "dry_run",
         "approval_required": true,
         "rollback": "restore prior seat map / reopen subscription within vendor grace period",
-        "created_at": "2026-11-29T02:08:03Z",
-        "signature": "dryrun_6d4727697489dea0"
+        "created_at": "2026-11-29T10:29:31Z",
+        "signature": "dryrun_9ce1a88bdc498524"
       },
       {
         "action_id": "act-002",
@@ -520,8 +520,8 @@
         "mode": "dry_run",
         "approval_required": false,
         "rollback": "restore prior seat map / reopen subscription within vendor grace period",
-        "created_at": "2026-11-29T02:08:03Z",
-        "signature": "dryrun_55e04a138a983593"
+        "created_at": "2026-11-29T10:29:31Z",
+        "signature": "dryrun_d533c74893dc466b"
       },
       {
         "action_id": "act-003",
@@ -530,8 +530,8 @@
         "mode": "dry_run",
         "approval_required": true,
         "rollback": "restore prior seat map / reopen subscription within vendor grace period",
-        "created_at": "2026-11-29T02:08:03Z",
-        "signature": "dryrun_a746805aa7c600fe"
+        "created_at": "2026-11-29T10:29:31Z",
+        "signature": "dryrun_6b2e6e45abf78edf"
       },
       {
         "action_id": "act-004",
@@ -540,8 +540,8 @@
         "mode": "dry_run",
         "approval_required": false,
         "rollback": "restore prior seat map / reopen subscription within vendor grace period",
-        "created_at": "2026-11-29T02:08:03Z",
-        "signature": "dryrun_94d76b78567dac3f"
+        "created_at": "2026-11-29T10:29:31Z",
+        "signature": "dryrun_01e177e98f0a562f"
       },
       {
         "action_id": "act-005",
@@ -550,8 +550,8 @@
         "mode": "dry_run",
         "approval_required": false,
         "rollback": "restore prior seat map / reopen subscription within vendor grace period",
-        "created_at": "2026-11-29T02:08:03Z",
-        "signature": "dryrun_30ec79bd9c9dc304"
+        "created_at": "2026-11-29T10:29:31Z",
+        "signature": "dryrun_d2a69f679c391dde"
       }
     ],
     "run_log": [
@@ -616,35 +616,35 @@
       "Asana": {
         "url": "https://asana.com/pricing",
         "status": 200,
-        "checked_at": "2026-11-29T02:08:03Z"
+        "checked_at": "2026-11-29T10:29:31Z"
       },
       "Figma": {
         "url": "https://www.figma.com/pricing/",
         "status": 200,
-        "checked_at": "2026-11-29T02:08:03Z"
+        "checked_at": "2026-11-29T10:29:31Z"
       },
       "Zoom": {
         "url": "https://www.zoom.us/pricing",
         "status": 200,
-        "checked_at": "2026-11-29T02:08:04Z"
+        "checked_at": "2026-11-29T10:29:32Z"
       },
       "Datadog": {
         "url": "https://www.datadoghq.com/pricing/",
         "status": 200,
-        "checked_at": "2026-11-29T02:08:04Z"
+        "checked_at": "2026-11-29T10:29:32Z"
       },
       "Intercom": {
         "url": "https://www.intercom.com/pricing",
         "status": 200,
-        "checked_at": "2026-11-29T02:08:04Z"
+        "checked_at": "2026-11-29T10:29:33Z"
       },
       "Slack": {
         "url": "https://slack.com/pricing",
         "status": 200,
-        "checked_at": "2026-11-29T02:08:04Z"
+        "checked_at": "2026-11-29T10:29:33Z"
       }
     },
-    "next_run_at": "2026-11-29T03:08:03Z"
+    "next_run_at": "2026-11-29T11:29:31Z"
   },
   "nvidia": {
     "generated_at": "2026-06-29T04:27:05Z",
