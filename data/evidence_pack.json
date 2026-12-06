@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:43:40Z",
+  "generated_at": "2026-12-06T10:27:34Z",
   "replayable": true,
   "company": "Acme AI Studio",
   "evidence_cards": [
@@ -250,8 +250,8 @@
       "mode": "dry_run",
       "approval_required": true,
       "rollback": "restore prior seat map / reopen subscription within vendor grace period",
-      "created_at": "2026-12-06T01:43:39Z",
-      "signature": "dryrun_5e76692b022230ee"
+      "created_at": "2026-12-06T10:27:33Z",
+      "signature": "dryrun_dfde665b8887c7b8"
     },
     {
       "action_id": "act-002",
@@ -260,8 +260,8 @@
       "mode": "dry_run",
       "approval_required": false,
       "rollback": "restore prior seat map / reopen subscription within vendor grace period",
-      "created_at": "2026-12-06T01:43:39Z",
-      "signature": "dryrun_92135e8aed8f376f"
+      "created_at": "2026-12-06T10:27:33Z",
+      "signature": "dryrun_ca2a59cd43de5c32"
     },
     {
       "action_id": "act-003",
@@ -270,8 +270,8 @@
       "mode": "dry_run",
       "approval_required": true,
       "rollback": "restore prior seat map / reopen subscription within vendor grace period",
-      "created_at": "2026-12-06T01:43:39Z",
-      "signature": "dryrun_d55e10ae573d47ee"
+      "created_at": "2026-12-06T10:27:33Z",
+      "signature": "dryrun_92b8d1025d476a47"
     },
     {
       "action_id": "act-004",
@@ -280,8 +280,8 @@
       "mode": "dry_run",
       "approval_required": false,
       "rollback": "restore prior seat map / reopen subscription within vendor grace period",
-      "created_at": "2026-12-06T01:43:39Z",
-      "signature": "dryrun_9da4c0691ca583e2"
+      "created_at": "2026-12-06T10:27:33Z",
+      "signature": "dryrun_de1617cfcce29481"
     },
     {
       "action_id": "act-005",
@@ -290,8 +290,8 @@
       "mode": "dry_run",
       "approval_required": false,
       "rollback": "restore prior seat map / reopen subscription within vendor grace period",
-      "created_at": "2026-12-06T01:43:39Z",
-      "signature": "dryrun_12b900914d244e5f"
+      "created_at": "2026-12-06T10:27:33Z",
+      "signature": "dryrun_06d7f3b066884b66"
     }
   ],
   "run_log": [
@@ -356,33 +356,33 @@
     "Asana": {
       "url": "https://asana.com/pricing",
       "status": 200,
-      "checked_at": "2026-12-06T01:43:39Z"
+      "checked_at": "2026-12-06T10:27:33Z"
     },
     "Figma": {
       "url": "https://www.figma.com/pricing/",
       "status": 200,
-      "checked_at": "2026-12-06T01:43:39Z"
+      "checked_at": "2026-12-06T10:27:33Z"
     },
     "Zoom": {
       "url": "https://www.zoom.us/pricing",
       "status": 200,
-      "checked_at": "2026-12-06T01:43:40Z"
+      "checked_at": "2026-12-06T10:27:34Z"
     },
     "Datadog": {
       "url": "https://www.datadoghq.com/pricing/",
       "status": 200,
-      "checked_at": "2026-12-06T01:43:40Z"
+      "checked_at": "2026-12-06T10:27:34Z"
     },
     "Intercom": {
       "url": "https://www.intercom.com/pricing",
       "status": 200,
-      "checked_at": "2026-12-06T01:43:40Z"
+      "checked_at": "2026-12-06T10:27:34Z"
     },
     "Slack": {
       "url": "https://slack.com/pricing",
       "status": 200,
-      "checked_at": "2026-12-06T01:43:40Z"
+      "checked_at": "2026-12-06T10:27:34Z"
     }
   },
-  "next_run_at": "2026-12-06T02:43:39Z"
+  "next_run_at": "2026-12-06T11:27:33Z"
 }
