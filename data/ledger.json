@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:27:33Z",
+  "generated_at": "2026-12-06T19:18:33Z",
   "business": "Otto Procurement Agent",
   "currency": "usd",
   "payment": {
@@ -14,9 +14,9 @@
     "public_demo_dataset": true
   },
   "stripe_event": {
-    "id": "evt_otto_procurement_1796552853",
+    "id": "evt_otto_procurement_1796584713",
     "type": "checkout.session.completed",
-    "created": 1796552853,
+    "created": 1796584713,
     "livemode": false,
     "data": {
       "object": {
@@ -31,50 +31,50 @@
         }
       }
     },
-    "local_signature": "bc4181bd3d7c84b4bb2c8b3b7690f67eb82f90049682c3333cf387aa1c997ef4"
+    "local_signature": "acd9082ca76728a96dca894fba1522da555d3f600c51b13a19f6d766e76312b2"
   },
   "entries": [
     {
       "type": "revenue",
       "label": "Success-fee checkout: 20% of first-year savings",
       "amount_cents": 1257600,
-      "source": "evt_otto_procurement_1796552853",
-      "timestamp": "2026-12-06T10:27:33Z"
+      "source": "evt_otto_procurement_1796584713",
+      "timestamp": "2026-12-06T19:18:33Z"
     },
     {
       "type": "spend",
       "label": "MoA council SaaS audit",
       "amount_cents": -1850,
       "approved_by": "policy:max_autonomous_ops_spend_5000c",
-      "timestamp": "2026-12-06T10:27:33Z"
+      "timestamp": "2026-12-06T19:18:33Z"
     },
     {
       "type": "spend",
       "label": "Spend ingestion and normalization",
       "amount_cents": -420,
       "approved_by": "policy:max_autonomous_ops_spend_5000c",
-      "timestamp": "2026-12-06T10:27:33Z"
+      "timestamp": "2026-12-06T19:18:33Z"
     },
     {
       "type": "spend",
       "label": "Provisioning plan generation",
       "amount_cents": -960,
       "approved_by": "policy:max_autonomous_ops_spend_5000c",
-      "timestamp": "2026-12-06T10:27:33Z"
+      "timestamp": "2026-12-06T19:18:33Z"
     },
     {
       "type": "spend",
       "label": "Static hosting allocation",
       "amount_cents": -190,
       "approved_by": "policy:max_autonomous_ops_spend_5000c",
-      "timestamp": "2026-12-06T10:27:33Z"
+      "timestamp": "2026-12-06T19:18:33Z"
     },
     {
       "type": "reserve",
       "label": "Reinvested into next SaaS audit cycle",
       "amount_cents": -50000,
       "approved_by": "policy:retain_positive_balance",
-      "timestamp": "2026-12-06T10:27:33Z"
+      "timestamp": "2026-12-06T19:18:33Z"
     }
   ],
   "balance_cents": 1204180,
